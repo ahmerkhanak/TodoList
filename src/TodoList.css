@@ -1,0 +1,134 @@
+/* Background with gradient overlay */
+body {
+    font-family: "Poppins", sans-serif;
+    height: 100vh;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background:
+        linear-gradient(rgb(0 0 0 / 3%), rgb(0 0 0 / 60%)), url(/src/assets/vibrant-night-sky-with-stars-nebula-galaxy.jpg) no-repeat center center fixed;
+    background-size: cover;
+}
+
+/* Glass card container */
+.container {
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(15px);
+    padding: 32px 36px;
+    border-radius: 20px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.6), 0 0 25px rgb(104 104 104 / 50%);
+    width: 380px;
+    color: #fff;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.container:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.8), 0 0 35px rgba(53, 53, 53, 0.7);
+}
+
+h1 {
+    font-size: 28px;
+    margin-bottom: 22px;
+    letter-spacing: 1.5px;
+    background: linear-gradient(135deg, #626262, #7cbaff, #74d5ff);
+    /* -webkit-background-clip: text; */
+    -webkit-text-fill-color: transparent;
+}
+
+/* Input section */
+.input-area {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 22px;
+}
+
+input {
+    flex: 1;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    outline: none;
+    font-size: 14px;
+    margin-right: 10px;
+    background: rgba(255, 255, 255, 0.15);
+    color: #fff;
+    transition: box-shadow 0.3s ease, background 0.3s ease;
+}
+
+input::placeholder {
+    color: rgba(255, 255, 255, 0.7);
+}
+
+input:focus {
+    background: rgba(255, 255, 255, 0.25);
+    box-shadow: 0 0 12px rgba(255, 255, 255, 0.6);
+}
+
+/* Add Task button - purple gradient */
+button {
+    padding: 12px 18px;
+    background: linear-gradient(135deg, #a5b6ff, #000000);
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+button:hover {
+    background: linear-gradient(135deg, #a9b9ff, #000000);
+    transform: scale(1.05);
+    box-shadow: 0 0 14px rgba(110, 178, 255, 0.7);
+}
+
+/* Todo list */
+ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+li {
+    background: rgba(255, 255, 255, 0.12);
+    margin: 10px 0;
+    padding: 12px 14px;
+    border-radius: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: transform 0.2s ease, background 0.3s ease;
+}
+
+li:hover {
+    background: rgba(255, 255, 255, 0.2);
+    transform: scale(1.02);
+    box-shadow: 0 0 10px rgba(255, 255, 255, 0.3);
+}
+
+li span {
+    flex: 1;
+    text-align: left;
+    font-size: 15px;
+    font-weight: 500;
+}
+
+/* Delete button - pink-red gradient */
+li button {
+    background: linear-gradient(135deg, #5c5c5c, #5e87ff);
+    padding: 6px 12px;
+    border-radius: 6px;
+    font-size: 12px;
+    transition: all 0.3s ease;
+}
+
+li button:hover {
+    background: linear-gradient(135deg, #5c5c5c, #5e87ff);
+    transform: scale(1.1);
+    box-shadow: 0 0 10px rgba(122, 153, 255, 0.6);
+}
